@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VALTRIX COMMERCE — eBay store management and e-commerce operations. Build a smarter online business with a dedicated operations partner.">
+  <meta name="theme-color" content="#0b1425">
+  <title>VALTRIX COMMERCE | eBay Store Management & E-commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b1425;--navy2:#111f35;--gold:#d8b36a;--gold2:#f0d49a;--ink:#182235;--muted:#687386;--paper:#f7f8fb;--white:#fff;--line:#e7eaf0}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}a{text-decoration:none;color:inherit}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:#070e1a;color:#cbd3df;font-size:12px;letter-spacing:.08em;padding:10px 0}.topbar .container{display:flex;justify-content:space-between;gap:20px}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,20,37,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;color:#fff}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.11em}.brand-mark{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:17px;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;font:600 9px "DM Sans";letter-spacing:.28em;color:#aab5c5;margin-top:3px}.navlinks{display:flex;align-items:center;gap:29px;font-size:13px;color:#d5dbe5}.navlinks a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:3px;background:var(--gold);color:#111a29;font-weight:700;font-size:13px;transition:.2s;border:1px solid var(--gold)}.nav-cta:hover,.btn:hover{background:var(--gold2);transform:translateY(-2px)}.menu{display:none;background:none;border:0;color:white;font-size:26px}
+    .hero{background:radial-gradient(circle at 78% 35%,#233754 0,#14243c 26%,#0b1425 62%);color:#fff;position:relative;overflow:hidden;padding:105px 0 100px}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(216,179,106,.18);border-radius:50%;right:-130px;top:-110px;box-shadow:0 0 0 55px rgba(216,179,106,.035),0 0 0 110px rgba(216,179,106,.025)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:65px;position:relative;z-index:1}.eyebrow{color:var(--gold2);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:32px;height:1px;background:var(--gold)}h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(42px,5.2vw,68px);line-height:1.08;letter-spacing:-.045em;margin:22px 0}.hero h1 em{font-style:normal;color:var(--gold2)}.hero-copy{max-width:570px;color:#c4cedb;font-size:16px;line-height:1.8}.hero-actions{display:flex;gap:14px;align-items:center;margin-top:32px;flex-wrap:wrap}.btn-outline{display:inline-flex;padding:13px 20px;border:1px solid #65748a;color:white;font-size:13px;border-radius:3px}.btn-outline:hover{border-color:var(--gold);color:var(--gold2)}.hero-note{margin-top:30px;color:#9eacbf;font-size:12px;letter-spacing:.04em}.hero-art{min-height:410px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:360px;height:360px;border:1px solid rgba(216,179,106,.45);border-radius:50%}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(216,179,106,.18);border-radius:50%;inset:25px}.orbit:after{inset:55px}.monogram{width:235px;height:235px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font:800 76px Manrope;letter-spacing:-.08em;box-shadow:0 0 70px rgba(216,179,106,.12);background:rgba(9,17,30,.45)}.orbit-label{position:absolute;bottom:22px;color:#cbd4e0;font-size:10px;letter-spacing:.3em;text-transform:uppercase}
+    .trust{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:27px 0}.trust-item{text-align:center;border-right:1px solid var(--line);padding:5px 15px}.trust-item:last-child{border:0}.trust-item strong{display:block;font:700 14px Manrope;color:var(--navy)}.trust-item span{font-size:11px;color:var(--muted);letter-spacing:.06em}
+    section{padding:92px 0}.section-head{max-width:680px;margin-bottom:44px}.kicker{font-size:11px;letter-spacing:.2em;color:#a27b36;font-weight:700;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;line-height:1.15;margin:14px 0}.section-head p{color:var(--muted);line-height:1.8;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-panel{background:var(--paper);padding:38px;border-left:3px solid var(--gold)}.about-panel h3{font-size:22px;margin:0 0 15px}.about-panel p{color:var(--muted);line-height:1.8;font-size:14px}.check-list{list-style:none;padding:0;margin:25px 0 0}.check-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.check-list li:before{content:"✓";color:#a27b36;font-weight:800;margin-right:12px}
+    .services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:#fff;border:1px solid var(--line);padding:30px 27px;min-height:220px;transition:.2s}.service-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(16,31,53,.08);border-color:#d8c49e}.service-icon{width:42px;height:42px;border:1px solid #e7d8b8;color:#a27b36;display:grid;place-items:center;font-size:18px;margin-bottom:23px}.service-card h3{font-size:17px;margin:0 0 11px}.service-card p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}
+    .model-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:start}.model-copy p{color:var(--muted);line-height:1.85;font-size:14px}.steps{display:grid;gap:0}.step{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}.step-no{font:700 17px Manrope;color:#b18b4b}.step h3{font-size:16px;margin:0 0 7px}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+    .founder{background:var(--navy);color:white;overflow:hidden}.founder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:center}.portrait-wrap{position:relative;max-width:390px;margin:auto}.portrait-wrap:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:0}.portrait{position:relative;z-index:1;width:100%;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;filter:saturate(.86)}.founder .section-head{margin:0}.founder h2{color:white}.founder p{color:#b9c4d3;line-height:1.85;font-size:14px}.founder-name{font:700 23px Manrope;color:#fff;margin-top:25px}.founder-role{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin-top:5px}.founder-quote{border-left:2px solid var(--gold);padding-left:18px;margin-top:28px;color:#e3d1ae!important;font-family:Manrope;font-size:16px!important}
+    .cta{background:#f4f0e8;text-align:center}.cta h2{font-size:clamp(30px,4vw,44px);margin:14px 0}.cta p{max-width:620px;margin:0 auto 28px;color:var(--muted);line-height:1.8;font-size:14px}.contact-note{font-size:12px;color:#7b8492;margin-top:18px}
+    footer{background:#070e1a;color:#aeb9c8;padding:35px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{color:white;font:800 14px Manrope;letter-spacing:.14em}.footer-brand span{color:var(--gold)}footer small{font-size:11px}.footer-links{display:flex;gap:20px;font-size:12px}.footer-links a:hover{color:var(--gold2)}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#0b1425;padding:22px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid,.about-grid,.model-grid,.founder-grid{grid-template-columns:1fr;gap:42px}.hero{padding:75px 0}.hero-art{min-height:330px}.orbit{width:290px;height:290px}.monogram{width:190px;height:190px;font-size:62px}.service-grid{grid-template-columns:repeat(2,1fr)}.founder-grid{gap:55px}.portrait-wrap{max-width:330px}.founder .section-head{order:-1}}
+    @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.topbar .container{justify-content:center}.topbar .container span:last-child{display:none}nav{height:70px}.brand{font-size:13px}.navlinks{top:70px}.hero{padding:62px 0}.hero-grid{gap:20px}h1{font-size:43px}.hero-copy{font-size:14px}.hero-art{min-height:270px}.orbit{width:245px;height:245px}.monogram{width:160px;height:160px;font-size:52px}.trust-grid{grid-template-columns:1fr;gap:14px}.trust-item{border:0;border-bottom:1px solid var(--line);padding:10px}.trust-item:last-child{border:0}section{padding:68px 0}.service-grid{grid-template-columns:1fr}.service-card{min-height:auto}.about-panel{padding:26px}.founder-grid{gap:42px}.footer-row{justify-content:center;text-align:center}.footer-links{justify-content:center;flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>SMARTER E-COMMERCE. STRONGER PARTNERSHIPS.</span><span>EBAY STORE MANAGEMENT &amp; ONLINE RETAIL</span></div></div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home"><span class="brand-mark"><span>V</span></span><span>VALTRIX<small>COMMERCE</small></span></a>
+      <div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#model">Our Model</a><a href="#founder">Leadership</a></div>
+      <a class="nav-cta" href="#contact">Discuss a Partnership</a>
+      <button class="menu" id="menu" aria-label="Open navigation">☰</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">E-commerce operations partner</div>
+          <h1>Building smarter<br><em>e-commerce</em><br>partnerships.</h1>
+          <p class="hero-copy">VALTRIX COMMERCE supports online retail growth through structured eBay store management, product listing operations and day-to-day marketplace support.</p>
+          <div class="hero-actions"><a class="btn" href="#contact">Explore a Partnership&nbsp; ↗</a><a class="btn-outline" href="#services">Discover Our Services</a></div>
+          <div class="hero-note">A focused approach to marketplace operations and collaboration.</div>
+        </div>
+        <div class="hero-art" aria-label="VALTRIX brand monogram"><div class="orbit"></div><div class="monogram">V.</div><div class="orbit-label">Trade · Technology · Growth</div></div>
+      </div>
+    </section>
+    <div class="trust"><div class="container trust-grid"><div class="trust-item"><strong>Marketplace Focus</strong><span>eBay store operations</span></div><div class="trust-item"><strong>Operational Support</strong><span>Listings &amp; daily management</span></div><div class="trust-item"><strong>Partnership Mindset</strong><span>Built around collaboration</span></div></div></div>
+    <section id="about"><div class="container about-grid">
+      <div class="section-head"><div class="kicker">About Valtrix</div><h2>Practical e-commerce support, built around partnership.</h2><p>VALTRIX COMMERCE is an e-commerce operations company focused on helping build and manage marketplace businesses. We bring structure to everyday store activities so partnerships can focus on clear communication, consistent operations and shared goals.</p></div>
+      <div class="about-panel"><h3>Our approach</h3><p>We believe successful online retail is supported by reliable processes, thoughtful product presentation and attentive store operations.</p><ul class="check-list"><li>Organised product listing workflows</li><li>Consistent day-to-day store support</li><li>Clear communication with partners</li><li>A collaborative, long-term mindset</li></ul></div>
+    </div></section>
+    <section class="services" id="services"><div class="container"><div class="section-head"><div class="kicker">What we do</div><h2>Marketplace operations that keep business moving.</h2><p>Our work is centred on the practical activities involved in operating an online marketplace store.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">▤</div><h3>eBay Store Management</h3><p>Structured support for everyday eBay store activities, organisation and operational workflows.</p></article>
+        <article class="service-card"><div class="service-icon">⌕</div><h3>Product Research</h3><p>Product and marketplace research to help inform listing and catalogue decisions.</p></article>
+        <article class="service-card"><div class="service-icon">↗</div><h3>Product Listing</h3><p>Creating and maintaining clear, organised product listings with attention to presentation.</p></article>
+        <article class="service-card"><div class="service-icon">◎</div><h3>Order Operations</h3><p>Support for routine order workflows and coordination throughout daily store operations.</p></article>
+        <article class="service-card"><div class="service-icon">◇</div><h3>Customer Support</h3><p>Professional communication support to help address buyer questions and service requests.</p></article>
+        <article class="service-card"><div class="service-icon">⌁</div><h3>Partner Coordination</h3><p>Transparent communication and a coordinated approach to ongoing business activities.</p></article>
+      </div>
+    </div></section>
+    <section id="model"><div class="container model-grid">
+      <div class="model-copy"><div class="kicker">How we collaborate</div><h2 style="font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.04em">A clear process. A shared direction.</h2><p>Our partnership approach is designed around operational support. We manage the agreed store activities while keeping partners informed about the process, responsibilities and performance.</p><p>Any partnership structure, investment, responsibilities and profit-sharing terms are discussed and agreed in writing before work begins.</p></div>
+      <div class="steps">
+        <div class="step"><div class="step-no">01</div><div><h3>Introductory Conversation</h3><p>We learn about your goals and explain how our e-commerce operations model works.</p></div></div>
+        <div class="step"><div class="step-no">02</div><div><h3>Understand the Structure</h3><p>We discuss account requirements, responsibilities, commercial terms and expectations.</p></div></div>
+        <div class="step"><div class="step-no">03</div><div><h3>Agree &amp; Get Started</h3><p>Once terms are clear and documented, the agreed operational workflow can begin.</p></div></div>
+        <div class="step"><div class="step-no">04</div><div><h3>Ongoing Coordination</h3><p>We manage agreed daily activities and maintain communication with our partners.</p></div></div>
+      </div>
+    </div></section>
+    <section class="founder" id="founder"><div class="container founder-grid">
+      <div class="portrait-wrap"><img class="portrait" src="assets/usama-hanan.webp" alt="Usama Hanan, Founder and CEO of VALTRIX COMMERCE"></div>
+      <div class="section-head"><div class="kicker">Leadership</div><h2>Meet the founder.</h2><p>VALTRIX COMMERCE is led by <strong style="color:#fff">Usama Hanan</strong>, Founder &amp; CEO. With a focus on eBay store operations and e-commerce partnerships, Usama works to build organised processes and dependable working relationships.</p><p class="founder-quote">“Our goal is to make e-commerce operations more structured, collaborative and easier to navigate.”</p><div class="founder-name">Usama Hanan</div><div class="founder-role">Founder &amp; Chief Executive Officer</div></div>
+    </div></section>
+    <section class="cta" id="contact"><div class="container"><div class="kicker">Start a conversation</div><h2>Let's explore what's possible.</h2><p>Interested in learning more about VALTRIX COMMERCE and our eBay store management partnership model? Get in touch to arrange an introductory conversation and understand the process.</p><a class="btn" href="mailto:">Contact VALTRIX COMMERCE&nbsp; ↗</a><div class="contact-note">Before publishing, replace this contact button with your official business email address.</div></div></section>
+  </main>
+  <footer><div class="container footer-row"><div><div class="footer-brand">VALTRIX <span>COMMERCE</span></div><small>© <span id="year"></span> VALTRIX COMMERCE. All rights reserved.</small></div><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#model">Our Model</a><a href="#founder">Founder</a></div></div></footer>
+  <script>
+    document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+    document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
